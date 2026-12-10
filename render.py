@@ -263,7 +263,7 @@ def render_dash(wx, now, colon_x, colon_w):
          font(36, 600), INK, "ls")
 
     sunset = daily["sunset"][0][-5:]
-    sunrise = daily["sunrise"][0][-5:]
+    sunrise = daily["sunrise"][1][-5:]  # after sunset, show tomorrow's
     sun_txt = f"Sunset {sunset}" if now.strftime("%H:%M") < sunset else f"Sunrise {sunrise}"
     details = [f"Rain {daily['precipitation_probability_max'][0] or 0}%",
                f"Wind {round(cur['wind_speed_10m'])} km/h",
