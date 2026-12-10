@@ -42,7 +42,8 @@ Works with a WinterBreak jailbreak (scriptlets in the Library); KUAL is optional
 4. In the Library, tap **Desk Dashboard**. The Kindle UI disappears and the dashboard takes over.
    (With KUAL installed you can also use **KUAL → Desk Dashboard**, including a one-off *Test download*.)
 
-**To exit:** short-press the power button (the normal Kindle UI comes back).
+**To exit:** press the power button or tap the screen; the normal Kindle UI comes back in a few seconds.
+`dash.log` records which one it saw (`exit by: ...`).
 If that ever doesn't work, hold the power button for ~20 seconds to restart the Kindle;
 the dashboard doesn't start on its own after a restart.
 
