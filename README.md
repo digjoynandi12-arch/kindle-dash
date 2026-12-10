@@ -32,15 +32,15 @@ Kindle ──(every 5 min, Wi-Fi)───────────────�
 
 ## 2. Set up the Kindle
 
-You need the jailbreak and **KUAL** installed already.
+Works with a WinterBreak jailbreak (scriptlets in the Library); KUAL is optional.
 
-1. Edit `kindle/extensions/deskdash/config.sh` and replace `YOUR_GITHUB_NAME` in `BASE_URL`.
-2. Plug the Kindle into your Mac and copy the `deskdash` folder into the Kindle's
-   `extensions/` folder, so it ends up at `/mnt/us/extensions/deskdash/`.
+1. `kindle/extensions/deskdash/config.sh` already points at this repo's `kindle` branch.
+2. Plug the Kindle into your Mac and copy:
+   - `kindle/extensions/deskdash` → the Kindle's `extensions/` folder
+   - `kindle/documents/Desk Dashboard.sh` → the Kindle's `documents/` folder
 3. Eject, connect the Kindle to Wi-Fi.
-4. Open **KUAL → Desk Dashboard → Test download**. The dashboard should appear once
-   (without a clock). Tap the screen to get back.
-5. **KUAL → Desk Dashboard → Start dashboard.** The Kindle UI disappears and the dashboard takes over.
+4. In the Library, tap **Desk Dashboard**. The Kindle UI disappears and the dashboard takes over.
+   (With KUAL installed you can also use **KUAL → Desk Dashboard**, including a one-off *Test download*.)
 
 **To exit:** short-press the power button (the normal Kindle UI comes back).
 If that ever doesn't work, hold the power button for ~20 seconds to restart the Kindle;
